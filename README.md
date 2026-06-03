@@ -7,7 +7,7 @@
 
 ## Organizers:
 
-[Samet Akcay](https://www.linkedin.com/in/sametakcay/), [Zhuo Wu](https://www.linkedin.com/in/wuzhuo/), [Michael Paulitsch](https://www.linkedin.com/in/michael-paulitsch/), [Ashutosh Kumar](https://www.linkedin.com/in/ashutoshkumar001/), Tao Xiong, [Adrian Boguszewski](https://www.linkedin.com/in/adrianboguszewski/),  [Sameer 
+[Samet Akcay](https://www.linkedin.com/in/sametakcay/), [Zhuo Wu](https://www.linkedin.com/in/wuzhuo/), [Guy Tamir](https://www.linkedin.com/in/guy-tamir-87098528/), [Michael Paulitsch](https://www.linkedin.com/in/michael-paulitsch/), [Ashutosh Kumar](https://www.linkedin.com/in/ashutoshkumar001/), Tao Xiong, [Adrian Boguszewski](https://www.linkedin.com/in/adrianboguszewski/),  [Sameer 
 Sheorey](https://www.linkedin.com/in/sameer-sheorey-a062349/) & [Benjamin Ummenhofer](https://www.linkedin.com/in/benjamin-ummenhofer-07a966293/)
 
 
@@ -25,7 +25,7 @@ tutorial culminates in a live demo on an affordable LeRobot-style arm, providing
 they can reproduce, benchmark, and extend for their own embodied AI research.
 
 
-## Outline
+## Outline:
 
 1.	Introduction: Embodied robotic manipulation and tabletop tasks
 2.	Module 1: Teleoperation data collection and visuomotor policy training with open-source tools 
@@ -35,8 +35,15 @@ they can reproduce, benchmark, and extend for their own embodied AI research.
 
 All Modules will be evaluated and deployed in an AI PC or edge system. Multiple Computer Vision tasks and Gen AI pipelines on a wide range of HW.
 
+## Tutorial Videos:
 
-## References 
+These two short videos introduce the Intel Physical AI vision behind this tutorial and show how Physical AI Studio helps developers move from simulation and robot-learning workflows toward deployable edge AI systems. They provide additional context for the hands-on modules, especially the path from perception, policy learning, and simulation to optimized deployment with OpenVINO on AI PCs and edge devices.
+
+- [OpenVINO Physical AI | Intel Software](https://youtu.be/kZV8oqqXM7w)
+- [Why do I love the Intel Physical AI Studio | Intel Software](https://youtu.be/f3jT6JX5gbA)
+
+
+## References: 
 [1] M. Oquab et al., “DINOv2: Learning Robust Visual Features without Supervision,” arXiv preprint arXiv:2304.07193, 2023. https://arxiv.org/pdf/2304.07193.
 
 [2] C. Chi et al., “Diffusion Policy: Visuomotor Policy Learning via Action Diffusion,” Robotics: Science and Systems (RSS), 2023. https://arxiv.org/abs/2303.0413.
